@@ -1,0 +1,40 @@
+{
+    "users": {
+        "user": "password",
+        "qwerty": "qwerty",
+        "2": "2",
+        "1122144": "1"
+    },
+    "chat_messages": {
+        "Logika": [
+            {
+                "type": "text",
+                "text": "'1' покинув чат.",
+                "sender": "Система"
+            },
+            {
+                "type": "text",
+                "text": "qvwer",
+                "sender": "1"
+            },
+            {
+                "type": "text",
+                "text": "qvwer",
+                "sender": "1"
+            }
+        ],
+        "xacapyr_adgikovic": [
+            {
+                "type": "text",
+                "text": "erhjwytwy",
+                "sender": "2"
+            },
+            {
+                "type": "text",
+                "text": "erhjwytwy",
+                "sender": "2"
+            }
+        ],
+        "Saved Messages": []
+    }
+}
